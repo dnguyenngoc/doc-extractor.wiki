@@ -1,2 +1,2 @@
-- [Page 1](link/to/page1.md) ✨
+- [Project Requirements](Project Requirements.md) ✨
 - [Page 2](link/to/page2.md) 📚
