@@ -1,2 +1,0 @@
-- [Project Requirements](https://github.com/dnguyenngoc/doc-extractor/wiki/Project-Requirements.md) ✨
-- [Page 2](link/to/page2.md) 📚
