@@ -1,8 +1,3 @@
----
-layout: default
-title: My Awesome Documentation
----
-
 # Welcome to Doc-Extractor Wiki
 
 ## Table of Contents
