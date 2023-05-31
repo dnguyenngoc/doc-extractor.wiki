@@ -1,2 +1,2 @@
-- [Project Requirements](Project Requirements.md) ✨
+- [Project Requirements](./wiki/Project-Requirements) ✨
 - [Page 2](link/to/page2.md) 📚
