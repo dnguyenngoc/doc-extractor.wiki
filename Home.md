@@ -1,9 +1,9 @@
 # Welcome to Doc-Extractor Wiki
 
 ## Table of Contents
-- [Project Requirements](./wiki/Project-Requirements)
-- [System Architecture Document](./wiki/System%20Architecture%20Document)
-- [User Story](./wiki/User%20Story.md)
-- [Members](./wiki/Members)
+- [Project Requirements](https://github.com/dnguyenngoc/doc-extractor/wiki/Project-Requirements)
+- [System Architecture Document](https://github.com/dnguyenngoc/doc-extractor/wiki/System%20Architecture%20Document)
+- [User Story](https://github.com/dnguyenngoc/doc-extractor/wiki/User%20Story)
+- [Members](https://github.com/dnguyenngoc/doc-extractor/wiki/Members)
 
 
