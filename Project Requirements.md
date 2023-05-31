@@ -1,11 +1,9 @@
-# Project Requirements
-
-## Introduction
+# Introduction
 This document serves as a comprehensive guide outlining the requirements for the development of an advanced web service that utilizes cutting-edge technologies to provide a powerful streaming pipeline processing solution for various document types, including doc and text. The main goal of this service is to empower customers by offering a user-friendly and flexible platform, allowing them to easily configure and customize their processing pipelines using a wide range of components. These components include state-of-the-art AI algorithms and advanced machine learning techniques to enhance the system's capabilities. Some key components such as image pre-processing, OCR, field detection, text processing, vv.. :tada:
 
-## Functional Requirements
+# Functional Requirements
 
-### 1. User Registration and Authentication
+## 1. User Registration and Authentication
 
 - Sign-Up with Google:
     + Users should have the option to sign up for the service using their Google accounts.
@@ -41,22 +39,22 @@ This document serves as a comprehensive guide outlining the requirements for the
 
 By implementing these user registration and authentication functionalities, users will have a seamless experience in signing up, logging in, and managing their accounts. The email verification process adds an extra layer of security, ensuring that only verified users can access the service.
 
-## Non-Functional Requirements
+# Non-Functional Requirements
 
-### 1. Scalability
+## 1. Scalability
 
 - The system should be designed to handle a large volume of document processing requests.
 - It should scale horizontally to accommodate increased load and ensure optimal performance.
 
-### 2. Security
+## 2. Security
 
 - The system should enforce secure communication between components and protect user data.
 
-### 3. Reliability and Availability
+## 3. Reliability and Availability
 
 - The system should be highly available and minimize downtime.
 
-### 3. Performance
+## 3. Performance
 
 - The system should be optimized for efficient processing of documents.
 - Response times for API requests and processing tasks should be within acceptable limits.
