@@ -11,7 +11,8 @@
 
     Acceptance Criteria:
     - The sign-up page should provide input fields for the user's email address and password.
-    - Upon submitting the sign-up form, the application should validate the provided information (e.g., the password should have a minimum length of 8 characters).
+    - Upon submitting the sign-up form, the application should validate the provided information (e.g., the password should have a minimum length of 8 characters, and the email should include a name, the @ symbol, and a domain name. Verify that the name part contains at least one character and doesn't start or end with a dot).
+    - The email address register is not in the system.
     - If the information is valid, the application should create a new user account with the provided email address and password.
     - After successful account creation, the user should be redirected to the application's home page with an unverified user status.
 
